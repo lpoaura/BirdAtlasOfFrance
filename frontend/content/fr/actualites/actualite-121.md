@@ -19,7 +19,7 @@ Ce document permet d’actualiser les connaissances sur les oiseaux communs puis
         href="[https://forms.office.com/Pages/ResponsePage.aspx?id=_5Tw-2uRf0qWp88ApY-5aiaJc0dZ9nFCstRhrehF-ndUQUMxS1RJQUVUSTBROFdYNUZXU0ZYM1BEUC4u](https://www.lpo.fr/qui-sommes-nous/toutes-nos-actualites/articles/actus-2026/decouvrez-le-bilan-2025-stoc-shoc-stom)"
         target="_blank"
         class="PrimaryButton"
-        style="display: inline-block; padding: 10px 20px; text-decoration: none; border-radius: 5px;"
+        style="display: inline-block; padding: 10px 20px; text-decoration: none; border-radius: 5px ;"
     >
       Découvrez le bilan Oiseaux communs 2025 STOC/SHOC/STOM !
     </a>
