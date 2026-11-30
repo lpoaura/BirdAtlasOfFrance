@@ -1,5 +1,5 @@
 ---
-title: 'STOC : les résultats 2025 enfin disponibles !'
+title: 'STOC : le bilan 2025 STOC/SHOC/STOM est disponible !'
 picture: actualite-121.webp
 credit: Hypolaïs polyglotte © Antoine Dusart
 centering: center
