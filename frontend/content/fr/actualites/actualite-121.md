@@ -11,7 +11,7 @@ active: true
 **Fruit d’un travail collaboratif entre le MNHN, l’OFB et la LPO, le bilan oiseaux communs 2025 permet d’actualiser les connaissances sur le STOC, le SHOC et le STOM. Ces trois suivis essentiels et complémentaires permettent de suivre chaque année les populations d’oiseaux communs au printemps, en hiver et en milieux de hautes altitudes.**
 
 Cette synthèse apporte de informations précieuses sur la santé des populations d’oiseaux et met en lumière que les indicateurs restent inquiétants : 38 % des espèces suivies dans le cadre du STOC ont des tendances en déclin sur le long terme. 
-Vous y découvrirez les toutes premières tendances SHOC publiées, les derniers travaux scientifiques auxquels les données STOC ont servi ou encore les conséquences des bouleversements climatiques sur les oiseaux de montagne (STOM). 
+Vous y découvrirez les **toutes premières tendances SHOC** publiées, les **derniers travaux scientifiques** auxquels les données STOC ont servi ou encore les **conséquences des bouleversements climatiques sur les oiseaux de montagne** (STOM). 
 Ce document permet d’actualiser les connaissances sur les oiseaux communs puisque le dernier rapport rendu public date de 2019. C’est grâce aux observations récoltées par des ornithologues bénévoles et professionnels, rejoints depuis 2023 par des agents de l’OFB, que ces résultats sont rendus possible. 
 
 <div style="text-align: center; margin-bottom: 20px;">
