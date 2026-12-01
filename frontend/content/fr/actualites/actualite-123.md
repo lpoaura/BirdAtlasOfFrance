@@ -24,7 +24,7 @@ En réalisant des prospections dans les mailles :
 Pour que les données alimentent en temps réel la plateforme ODF, il faut les saisir sur Faune-France : soit sur le terrain avec NaturaList, soit à la maison directement sur Faune-France. Selon vos modes de prospections, vous pouvez faire des **EPOC** ou bien des **listes complètes**. Mais les **données ponctuelles** sont toutes aussi intéressantes notamment lorsqu’elles sont accompagnées de codes de nidification. 
 
 ## Zoom sur la période hivernale
-À partir du 1er décembre et jusqu'au 31 janvier de l'année suivante, toutes les données collectées sur [Faune-France](https://www.faune-france.org/) alimentent les **listes d'espèces sur la période hivernale** !
-Plus concrètement, vos données saisies durant cette période permettent la mise à jour de la répartition des espèces. Tout d’abord, dans l’onglet **prospection** qui marche ** en temps réel**, puis à terme, dans les **fiches espèces**.
+À partir du **1er décembre** et jusqu'au 31 janvier de l'année suivante, toutes les données collectées sur [Faune-France](https://www.faune-france.org/) alimentent les **listes d'espèces sur la période hivernale** !
+Plus concrètement, vos données saisies durant cette période permettent **la mise à jour de la répartition des espèces**. Tout d’abord, dans l’onglet **prospection** qui marche **en temps réel**, puis à terme, dans les **fiches espèces**.
 
 **En résumé, le changement de période est une étape importante de l'atlas : il garantit des données à jour et une meilleure image de la répartition des espèces en France. Chaque prospection, même modeste, compte ! Alors n'hésitez pas à consulter les mailles proches de chez vous : vos observations d'aujourd'hui construisent les connaissances de demain.**
