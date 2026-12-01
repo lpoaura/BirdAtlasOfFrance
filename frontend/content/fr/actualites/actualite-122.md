@@ -14,7 +14,7 @@ Pour un grand nombre d'espèces, vous trouverez une fiche composée de trois vol
 - « Fiche espèce » : une synthèse rédigée des principales caractéristiques de l'espèce, accompagnée de photos ;
 - « Diagrammes » : des graphiques de tendances (mis à jour en temps réel) et/ou des tableaux d'estimations de tailles de population aux différentes périodes de présence de l'espèce ;
 - « Cartes » : les cartes de répartition de l'espèce selon les périodes de présence.
-- 
+  
 Une question sur l'utilisation de la plateforme ? N'hésitez pas à consulter le (matériel et méthodes)[https://oiseauxdefrance.org/about/materiel_methodes] !
 
 Une suggestion ou une question restée sans réponse ? Écrivez-nous : oiseauxdefrance@lpo.fr.
