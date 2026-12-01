@@ -5,7 +5,7 @@ credit:
 centering: center
 author: Oiseaux de France
 date: '2026-12-9'
-tags: [ODF, fonctionalités, fiches espèces]
+tags: [ODF, fonctionnalités, fiches espèces]
 active: true
 ---
 **La plateforme Oiseaux de France (ODF) remplace désormais les atlas papier et centralise les connaissances issues des données collectées via Faune-France et les plateformes associées, sur les espèces d'oiseaux de France métropolitaine et d'outre-mer.**
