@@ -1,7 +1,7 @@
 ---
 title: 'ODF : avez-vous consulté les fiches espèces ?'
 picture: actualite-122.webp
-credit: 
+credit: Merle noir Emile Barbelette
 centering: center
 author: Oiseaux de France
 date: '2026-12-09'
