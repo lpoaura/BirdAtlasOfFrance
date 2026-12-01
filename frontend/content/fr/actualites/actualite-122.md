@@ -18,7 +18,7 @@ Pour un grand nombre d'espèces, vous trouverez une fiche composée de trois vol
 
 **Volet 3 « Cartes »** : les cartes de répartition de l'espèce selon les périodes de présence.
   
-Une question sur l'utilisation de la plateforme ? N'hésitez pas à consulter le (matériel et méthodes)[https://oiseauxdefrance.org/about/materiel_methodes] !
+Une question sur l'utilisation de la plateforme ? N'hésitez pas à consulter le [matériel et méthodes](https://oiseauxdefrance.org/about/materiel_methodes) !
 
 Une suggestion ou une question restée sans réponse ? Écrivez-nous : oiseauxdefrance@lpo.fr.
 
