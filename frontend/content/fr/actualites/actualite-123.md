@@ -1,7 +1,7 @@
 ---
 title: "Atlassing : changement de la période de prospection et passage en mode hiver !"
 picture: actualite-123.webp
-credit: Grosbecs casse-noyaux © 
+credit: Grosbecs casse-noyaux © Fabrice Cahez
 centering: center
 author: Oiseaux de France
 date: '2026-12-01'
