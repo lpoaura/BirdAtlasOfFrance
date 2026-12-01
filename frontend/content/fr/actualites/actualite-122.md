@@ -20,7 +20,7 @@ Pour un grand nombre d'espèces, vous trouverez une fiche composée de trois vol
   
 Une question sur l'utilisation de la plateforme ? N'hésitez pas à consulter le [matériel et méthodes](https://oiseauxdefrance.org/about/materiel_methodes) !
 
-Une suggestion ou une question restée sans réponse ? Écrivez-nous : oiseauxdefrance@lpo.fr.
+Une suggestion ou une question restée sans réponse ? Écrivez-nous à oiseauxdefrance@lpo.fr.
 
 
 
