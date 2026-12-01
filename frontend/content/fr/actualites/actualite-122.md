@@ -4,7 +4,7 @@ picture: actualite-122.webp
 credit: 
 centering: center
 author: Oiseaux de France
-date: '2026-12-9'
+date: '2026-12-09'
 tags: [ODF, fonctionnalités, fiches espèces]
 active: true
 ---
