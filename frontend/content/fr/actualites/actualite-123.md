@@ -17,7 +17,7 @@ Toujours le même objectif : enrichir les listes d'espèces de chaque maille !
 ## Comment contribuer ?
 
 En réalisant des prospections dans les mailles :
- soit en ciblant une espèce et une période, dans le but de confirmer sa présence sur la nouvelle période ;
+- soit en ciblant une espèce et une période, dans le but de confirmer sa présence sur la nouvelle période ;
 - soit en réalisant un inventaire complet de la maille, pour noter le plus grand nombre d'espèces possible !
 
 ## Où enregistrer les informations ?
